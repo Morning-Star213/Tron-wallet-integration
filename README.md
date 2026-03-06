@@ -9,7 +9,7 @@ This is a React application to fetch and display details from TRON Blockchain wa
 
 Feel free to add extra functions or improvements, this helps me to familiarise myself with source control and open source project managing. By contributing, you also help to build yet another open-source tool on TRON Network. 
 
------
+-----zooom
 ## Tested Wallets
 
 - KLEVER  -  https://klever.io/en/
